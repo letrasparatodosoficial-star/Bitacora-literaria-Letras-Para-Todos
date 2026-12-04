@@ -1650,6 +1650,9 @@
         }));
         localSavedOk = true;
       } catch (e) {}
+if (typeof window.sincronizarBitacoraNube === "function") {
+  window.sincronizarBitacoraNube(payload);
+}
 
       try {
         if (dbInstance) {
